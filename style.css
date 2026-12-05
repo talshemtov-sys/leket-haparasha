@@ -239,3 +239,18 @@ header .day{padding:6px 0 8px}
 .endnote{display:block;width:100%;min-height:48px;margin:14px 0 2px;border:1px solid var(--line);background:transparent;color:var(--blue);border-radius:12px;font:600 15px Assistant,sans-serif;cursor:pointer;padding:10px}
 nav.five{grid-template-columns:repeat(5,minmax(0,1fr))}
 nav .fbnav{color:var(--h4)}
+/* read mark, onboarding tour, widget guide (council 2026-12-05) */
+.rdone{color:var(--blue);font-weight:600}
+.tour{position:fixed;inset:0;z-index:30;background:rgba(10,20,40,.55);display:flex;align-items:center;justify-content:center;padding:16px}
+.tcard{position:relative;background:var(--page);color:var(--ink);border-radius:20px;max-width:420px;width:100%;max-height:92vh;overflow:auto;padding:18px 18px 16px;text-align:center;box-shadow:0 10px 40px rgba(0,0,0,.3)}
+.tcard img{width:100%;max-height:46vh;object-fit:contain;border-radius:12px;background:var(--cream2);margin:22px 0 8px}
+.tcard h2{font-family:"David Libre",serif;font-size:24px;margin:6px 0}
+.tcard p{font-size:16px;line-height:1.55;margin:0 0 12px;color:var(--ink)}
+.tskip{position:absolute;top:10px;inset-inline-end:12px;border:0;background:none;color:var(--soft);font:600 14px Assistant,sans-serif;cursor:pointer;padding:6px}
+.tdots{display:flex;gap:6px;justify-content:center;margin:10px 0}
+.tdots i{width:8px;height:8px;border-radius:50%;background:var(--line)}.tdots i.on{background:var(--blue)}
+.wshot{width:100%;border-radius:14px;margin:12px 0}
+.steps{padding-inline-start:22px;line-height:1.7;font-size:16px}
+.wcard{background:var(--cream2);border:1px solid var(--gold);border-radius:14px;padding:14px;margin:14px 0;display:flex;flex-direction:column;gap:4px}
+.wcard span{color:var(--soft);font-size:14px}
+.tnever{display:flex;gap:8px;align-items:center;justify-content:center;font-size:14px;color:var(--soft);margin:4px 0}
