@@ -295,3 +295,17 @@ html{touch-action:pan-x pan-y}
 .resume .resgo{flex:1;text-align:start;background:none;border:0;padding:10px 12px;font:inherit;color:inherit;cursor:pointer;display:flex;flex-direction:column;gap:2px}
 .resume .resgo b{font-size:.95em}.resume .resgo span{font-size:.85em;opacity:.8}
 .resume .resx{background:none;border:0;padding:0 14px;font-size:1.3em;color:inherit;opacity:.6;cursor:pointer}
+/* sign-in + sync (2026-12-06) */
+.syncinv{margin:10px 0 6px;padding:12px 14px;border:1px solid var(--gold,#b8954a);border-radius:12px;background:var(--panel,#f3ecdc)}
+.syncinv b{display:block;font-size:1em}.syncinv p{margin:4px 0 10px;font-size:.9em;opacity:.85}
+.syncbtns{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.gbtn{display:inline-flex;align-items:center;gap:10px;background:#fff;color:#1f1f1f;border:1px solid #747775;border-radius:20px;padding:8px 16px;font:500 15px/1.2 system-ui,Roboto,Arial,sans-serif;cursor:pointer}
+.gbtn.big{display:flex;margin:16px auto;padding:11px 22px;font-size:16px}
+.linkbtn{background:none;border:0;color:inherit;opacity:.7;text-decoration:underline;font:inherit;cursor:pointer}
+.acct .benefits{margin:12px 0;padding-inline-start:0;list-style:none}
+.acct .benefits li{padding:6px 0 6px 0;padding-inline-start:26px;position:relative}
+.acct .benefits li::before{content:'✓';position:absolute;inset-inline-start:2px;color:var(--gold,#b8954a);font-weight:700}
+.acct h3.danger{margin:26px 0 6px;font-size:.85em;color:#a33;font-weight:600}
+.dangerbtn span:first-child{color:#a33}
+.btn.danger{background:#a33;color:#fff;border-color:#a33}
+.syncrow small{opacity:.75}
