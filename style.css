@@ -284,3 +284,6 @@ html{touch-action:pan-x pan-y}
 .holtoc{padding:0 14px 6px}
 .chagtag{display:inline-block;font:700 11px Assistant,sans-serif;color:#8a6a1f;background:rgba(255,209,102,.3);border-radius:6px;padding:1px 6px}
 @media (min-width:700px){.holcard{max-width:34em;margin-inline:auto}}
+.holitem{border-inline-start:3px solid var(--gold);padding-inline-start:12px}
+.hollabel{font:700 12px Assistant,sans-serif;color:#8a6a1f;margin:4px 0 2px}
+.holmore{margin:6px 0 4px}
