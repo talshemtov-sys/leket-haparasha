@@ -290,3 +290,8 @@ html{touch-action:pan-x pan-y}
 .sentrow{border-bottom:1px solid var(--line);padding:12px 0}
 .sentrow .sm{font:600 12px Assistant,sans-serif;color:var(--soft)}
 .sentrow .st{margin:4px 0;white-space:pre-wrap;font-size:15px}
+/* resume reading (2026-12-06) */
+.resume{display:flex;align-items:stretch;gap:6px;margin:10px 0 4px;background:var(--panel,#f3ecdc);border:1px solid var(--gold,#b8954a);border-radius:12px;overflow:hidden}
+.resume .resgo{flex:1;text-align:start;background:none;border:0;padding:10px 12px;font:inherit;color:inherit;cursor:pointer;display:flex;flex-direction:column;gap:2px}
+.resume .resgo b{font-size:.95em}.resume .resgo span{font-size:.85em;opacity:.8}
+.resume .resx{background:none;border:0;padding:0 14px;font-size:1.3em;color:inherit;opacity:.6;cursor:pointer}
