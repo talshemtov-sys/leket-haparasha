@@ -270,3 +270,9 @@ html{touch-action:pan-x pan-y}
 .hrchip{border:1px solid var(--line);background:var(--page);color:var(--blue);font:600 14px Assistant,sans-serif;border-radius:999px;padding:7px 14px;min-height:40px;cursor:pointer}
 .hrchip.on{background:var(--blue);color:#fff;border-color:var(--blue)}
 @media (min-width:700px){.hrrow{max-width:34em;margin-inline:auto}}
+/* source links (2026-12-06): quiet dotted underline, same colour */
+.text a.sref{color:inherit;text-decoration:underline dotted;text-decoration-color:color-mix(in srgb,var(--h4) 70%,transparent);text-underline-offset:3px;text-decoration-thickness:1px;padding:6px 0;cursor:pointer}
+.text a.sref.chk{text-decoration-style:solid;text-decoration-color:#2e8b57}
+.text .sref-miss{background:rgba(179,38,62,.12);border-radius:3px}
+.srcsheet h3{font-family:"David Libre",David,serif;margin:0 0 6px}
+.srctext{font-family:"David Libre",David,serif;font-size:calc(var(--fs)*.95);line-height:1.7;max-height:52vh;overflow:auto;padding:4px 2px 8px;white-space:normal}
