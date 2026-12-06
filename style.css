@@ -265,3 +265,8 @@ html{touch-action:pan-x pan-y}
   .text,.shaar{max-width:34em;margin-inline:auto}
   .ihead,.tools,.endnote,.dmeta,.toch,.toc{max-width:34em;margin-inline:auto}
 }
+/* hide what I've read (2026-12-06) */
+.hrrow{margin:6px 0 2px}
+.hrchip{border:1px solid var(--line);background:var(--page);color:var(--blue);font:600 14px Assistant,sans-serif;border-radius:999px;padding:7px 14px;min-height:40px;cursor:pointer}
+.hrchip.on{background:var(--blue);color:#fff;border-color:var(--blue)}
+@media (min-width:700px){.hrrow{max-width:34em;margin-inline:auto}}
