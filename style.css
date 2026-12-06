@@ -287,3 +287,6 @@ html{touch-action:pan-x pan-y}
 .holitem{border-inline-start:3px solid var(--gold);padding-inline-start:12px}
 .hollabel{font:700 12px Assistant,sans-serif;color:#8a6a1f;margin:4px 0 2px}
 .holmore{margin:6px 0 4px}
+.sentrow{border-bottom:1px solid var(--line);padding:12px 0}
+.sentrow .sm{font:600 12px Assistant,sans-serif;color:var(--soft)}
+.sentrow .st{margin:4px 0;white-space:pre-wrap;font-size:15px}
