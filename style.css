@@ -371,3 +371,7 @@ button.tsec{cursor:pointer;min-height:44px;border-top:1px solid var(--line);marg
 .stlist a{display:flex;gap:10px;align-items:baseline;padding:10px 2px;border-bottom:1px solid var(--line,#eee);color:inherit;text-decoration:none;min-height:44px}
 .stlist small{color:var(--soft);white-space:nowrap;min-width:4.5em}.stlist span{flex:1}.stlist i{font-style:normal;color:var(--blue)}
 .stsheet{max-height:80vh;overflow:auto}
+
+.typechips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 18px}.typechips button{min-height:44px;padding:8px 14px;border-radius:22px;border:1px solid var(--line,#ddd);background:var(--card,#fff);color:inherit;font:inherit}.typechips small{color:var(--soft)}
+.stgrp{font-weight:700;color:var(--gold,#8a5a12);margin:14px 0 2px}
+.finish.notyet>div:first-child{color:var(--soft)}
