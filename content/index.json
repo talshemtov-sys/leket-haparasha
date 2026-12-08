@@ -4,7 +4,7 @@
   "hebcal": "Miketz",
   "name": "מקץ",
   "status": "טיוטה ראשונה: כל 7 העליות מוכנות",
-  "version": "1b37e7f0b7",
+  "version": "09c38376f5",
   "counts": [
    17,
    11,
@@ -20,7 +20,7 @@
   "hebcal": "Vayeshev",
   "name": "וישב",
   "status": "טיוטה: עלייה 1 טיוטה 2, עליות 2-7 מתוך פרק v8, עלייה 5 עוד לא נכתבה",
-  "version": "9a61c0bf40",
+  "version": "d428516fa3",
   "counts": [
    39,
    1,
@@ -36,7 +36,7 @@
   "hebcal": "Vayigash",
   "name": "ויגש",
   "status": "טיוטה ראשונה: עליות נוספות בדרך",
-  "version": "6d2aebdd2a",
+  "version": "645f846803",
   "counts": [
    18,
    22,
