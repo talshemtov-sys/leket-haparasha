@@ -182,7 +182,9 @@ nav button.on{color:var(--blue)}
 .rb[disabled]{color:var(--line);cursor:default}
 .rb.list{border-inline-end:1px solid var(--line);min-width:64px}
 .rpos{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;padding:0 10px}
-.rpos b{font-size:13px;color:var(--soft);font-weight:600}
+.rpos b{font-size:13px;color:var(--soft);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rpos b i{font-style:normal}
+@media (max-width:359px){.rpos b i.ral{display:none}}
 .rpos span{font-family:"David Libre",serif;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 body.rbon main{padding-bottom:calc(160px + env(safe-area-inset-bottom,0px))}
 body.rbon .snack{bottom:calc(128px + env(safe-area-inset-bottom,0px))}
@@ -353,3 +355,9 @@ button.tsec{cursor:pointer;min-height:44px;border-top:1px solid var(--line);marg
 /* "↩ חזרה" after jumping to a cross-referenced article (council 2026-12-08) */
 #backchip{position:fixed;inset-inline-start:16px;bottom:calc(150px + env(safe-area-inset-bottom,0px));z-index:15;border:1px solid var(--line);background:var(--page);color:var(--ink);font:700 15px Assistant,sans-serif;border-radius:99px;padding:10px 16px;min-height:44px;box-shadow:0 2px 10px rgba(0,0,0,.15);cursor:pointer}
 .srcsheet small{color:var(--soft);font-size:14px}
+
+/* council 2026-12-08: way back to the contents box at the end of every article; points in lists clearly apart */
+.backtoc{display:block;margin:6px auto 0;min-height:44px;padding:0 14px;background:none;border:0;color:var(--blue);font:inherit;font-size:15px;cursor:pointer}
+.text li{margin-bottom:.8em}
+#toc a.flash{animation:tflash 1.2s ease-out}
+@keyframes tflash{0%{background:#f3dfa6}100%{background:transparent}}
