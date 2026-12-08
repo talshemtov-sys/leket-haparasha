@@ -375,4 +375,5 @@ button.tsec{cursor:pointer;min-height:44px;border-top:1px solid var(--line);marg
 .typechips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 18px}.typechips button{min-height:44px;padding:8px 14px;border-radius:22px;border:1px solid var(--line,#ddd);background:var(--card,#fff);color:inherit;font:inherit}.typechips small{color:var(--soft)}
 .stgrp{font-weight:700;color:var(--gold,#8a5a12);margin:14px 0 2px}
 .finish.notyet>div:first-child{color:var(--soft)}
-.troles{font-size:14px;color:var(--soft);margin:-2px 0 6px}.tthread{font-size:15px;color:var(--gold,#8a5a12);margin:0 0 8px;font-weight:600}
+.troles{font-size:14px;color:var(--soft);margin:-2px 0 6px}.tthread{font-size:15px;color:#7a4f0e;margin:0 0 8px;font-weight:600}
+@media (prefers-color-scheme:dark){.tthread{color:#e2b866}}body.dark .tthread{color:#e2b866}
