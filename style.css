@@ -377,3 +377,6 @@ button.tsec{cursor:pointer;min-height:44px;border-top:1px solid var(--line);marg
 .finish.notyet>div:first-child{color:var(--soft)}
 .troles{font-size:14px;color:var(--soft);margin:-2px 0 6px}.tthread{font-size:15px;color:#7a4f0e;margin:0 0 8px;font-weight:600}
 @media (prefers-color-scheme:dark){.tthread{color:#e2b866}}body.dark .tthread{color:#e2b866}
+.toc.tles a{grid-template-columns:48px 1fr auto}.toc .tn.trole{font-family:inherit;font-size:13px;font-weight:600;color:var(--soft);text-align:start;align-self:center;white-space:nowrap}
+.toc a.vis .tn.trole{font-size:13px}.toc a.vis .tn.trole::after{content:" ✓";font-size:13px;color:var(--blue)}
+.nstrip{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}.nstrip a{min-width:40px;height:40px;display:flex;align-items:center;justify-content:center;border:1px solid var(--line,#ddd);border-radius:20px;color:var(--blue);text-decoration:none;font-weight:600}.nstrip a.vis{background:var(--blue);color:#fff;border-color:var(--blue)}
