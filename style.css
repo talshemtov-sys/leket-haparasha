@@ -412,3 +412,18 @@ button.tsec{cursor:pointer;min-height:44px;border-top:1px solid var(--line);marg
 /* v0.9.25: status-bar strip so scrolled content (and the sticky view header) never runs under the clock/battery */
 :root{--sat:max(env(safe-area-inset-top,0px),var(--safe-area-inset-top,0px))}
 body::before{content:"";position:fixed;top:0;left:0;right:0;height:var(--sat);background:var(--blueBg);z-index:8;pointer-events:none}
+/* v0.9.26: with the keyboard open, dialogs stay below the status bar and scroll inside */
+.modal{padding-top:calc(var(--sat) + 8px)}
+.modal>.sheet{max-height:100%;overflow-y:auto}
+/* "מאוצר רבותינו" (council 2026-12-13 B2): a small third card under the two main cards, and its own view */
+.vclassic{display:grid;grid-template-columns:1fr auto;align-items:center;gap:2px 10px;width:100%;margin:-4px 0 14px;padding:12px 14px;border:1px solid var(--line);border-inline-start:4px solid #b08a3c;border-radius:14px;background:var(--page);color:var(--ink);text-align:start;font:inherit;cursor:pointer;min-height:44px}
+.vclassic small{grid-column:1;color:#8a6a24;font-weight:700;font-size:14px}
+.vclassic b{grid-column:1;font-size:17px}
+.vclassic span{grid-column:1;color:var(--soft);font-size:14px}
+.vclassic .tn{grid-column:2;grid-row:1/4;font-style:normal;font-size:18px}
+.vclassic .tn.on{color:#2e7d32}
+.item.classic .clsk{color:#8a6a24;font-weight:700}
+.clstext p{margin:0 0 .8em}
+.clslic{color:var(--soft);font-size:14px;margin:6px 0 10px}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .vclassic small,:root:not([data-theme=light]) .item.classic .clsk{color:#d9b56a}}
+:root[data-theme=dark] .vclassic small,:root[data-theme=dark] .item.classic .clsk{color:#d9b56a}
