@@ -392,7 +392,7 @@ button.tsec{cursor:pointer;min-height:44px;border-top:1px solid var(--line);marg
 .vcard b{font-family:"David Libre",David,serif;font-size:calc(var(--fs)*1.25);color:var(--blue)}
 .vcard span{font-size:15px;color:var(--soft)}
 .pbar{display:block;width:100%;height:5px;border-radius:3px;background:var(--line);margin-top:6px;overflow:hidden}.pbar i{display:block;height:100%;background:#2e7d32;border-radius:3px}
-.vhead{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:8px;margin:-18px -18px 10px;padding:8px 12px;background:var(--page);border-bottom:1px solid var(--line)}
+.vhead{position:sticky;top:var(--sat);z-index:5;display:flex;align-items:center;gap:8px;margin:-18px -18px 10px;padding:8px 12px;background:var(--page);border-bottom:1px solid var(--line)}
 .vback{min-width:44px;min-height:44px;border:0;background:none;font-size:24px;color:var(--blue);cursor:pointer}
 .vtt{flex:1;min-width:0;display:flex;flex-direction:column}.vtt b{font-family:"David Libre",David,serif;font-size:18px}.vtt small{font-size:13px;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .vtog{display:flex;border:1px solid var(--line);border-radius:20px;overflow:hidden;flex-shrink:0}
@@ -402,3 +402,13 @@ button.tsec{cursor:pointer;min-height:44px;border-top:1px solid var(--line);marg
 .daymoved{margin:6px 0 10px}
 :root[data-theme=dark] .ltag{background:#1f3324;color:#9fd0a8}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .ltag{background:#1f3324;color:#9fd0a8}}
+/* readers' notes (council 2026-12-13 B1) */
+.rnotes{margin:10px 0 4px;border-top:1px solid var(--line);padding-top:8px}
+.rnotes summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--blue);font-weight:600;font-size:15px}
+.rnote{padding:10px 12px;margin:8px 0;border-radius:12px;background:var(--tint)}.rnote p{margin:2px 0 4px;line-height:1.6}
+.rnk,.rnn{font-size:13px;color:var(--soft)}.rnr{margin-top:6px;padding-top:6px;border-top:1px dashed var(--line);font-size:15px}
+.rfixed{margin:8px 0 0;font-size:14px;color:#2e7d32}
+
+/* v0.9.25: status-bar strip so scrolled content (and the sticky view header) never runs under the clock/battery */
+:root{--sat:max(env(safe-area-inset-top,0px),var(--safe-area-inset-top,0px))}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:var(--sat);background:var(--blueBg);z-index:8;pointer-events:none}
