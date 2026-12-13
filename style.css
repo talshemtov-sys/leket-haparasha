@@ -380,3 +380,25 @@ button.tsec{cursor:pointer;min-height:44px;border-top:1px solid var(--line);marg
 .toc.tles a{grid-template-columns:48px 1fr auto}.toc .tn.trole{font-family:inherit;font-size:13px;font-weight:600;color:var(--soft);text-align:start;align-self:center;white-space:nowrap}
 .toc a.vis .tn.trole{font-size:13px}.toc a.vis .tn.trole::after{content:" ✓";font-size:13px;color:var(--blue)}
 .nstrip{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}.nstrip a{min-width:40px;height:40px;display:flex;align-items:center;justify-content:center;border:1px solid var(--line,#ddd);border-radius:20px;color:var(--blue);text-decoration:none;font-weight:600}.nstrip a.vis{background:var(--blue);color:#fff;border-color:var(--blue)}
+.srctext mark.srcq{background:#f3e3b5;color:inherit;border-radius:3px;padding:0 2px}
+:root[data-theme=dark] .srctext mark.srcq{background:#5a4a20}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .srctext mark.srcq{background:#5a4a20}}
+/* council 2026-12-13: two cards, separate views, read marks in every list, no numbers */
+.toc.tles a{grid-template-columns:30px 1fr auto}
+.toc .tn.trd{grid-column:1;font-family:inherit;font-size:18px;font-weight:700;color:var(--soft);align-self:center;text-align:center}
+.toc a.vis .tn.trd{font-size:18px;color:#2e7d32}.toc a.vis .tn.trd::after{content:none}
+.vcards{display:grid;gap:12px;margin:14px 0 18px}
+.vcard{display:flex;flex-direction:column;align-items:flex-start;gap:4px;text-align:start;padding:16px 18px;min-height:88px;border:1px solid var(--line);border-radius:16px;background:var(--page);color:var(--ink);font:inherit;cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.vcard b{font-family:"David Libre",David,serif;font-size:calc(var(--fs)*1.25);color:var(--blue)}
+.vcard span{font-size:15px;color:var(--soft)}
+.pbar{display:block;width:100%;height:5px;border-radius:3px;background:var(--line);margin-top:6px;overflow:hidden}.pbar i{display:block;height:100%;background:#2e7d32;border-radius:3px}
+.vhead{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:8px;margin:-18px -18px 10px;padding:8px 12px;background:var(--page);border-bottom:1px solid var(--line)}
+.vback{min-width:44px;min-height:44px;border:0;background:none;font-size:24px;color:var(--blue);cursor:pointer}
+.vtt{flex:1;min-width:0;display:flex;flex-direction:column}.vtt b{font-family:"David Libre",David,serif;font-size:18px}.vtt small{font-size:13px;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.vtog{display:flex;border:1px solid var(--line);border-radius:20px;overflow:hidden;flex-shrink:0}
+.vtog button{min-height:40px;padding:0 10px;border:0;background:none;font:inherit;font-size:14px;color:var(--soft);cursor:pointer}.vtog button.on{background:var(--blue);color:#fff;font-weight:600}
+.ltag{font-style:normal;font-size:12px;color:#1d6b2f;background:#edf7ef;border-radius:8px;padding:1px 6px;margin-inline-start:4px;white-space:nowrap}
+.finish .fleft{font-size:16px;font-weight:600;min-height:44px}
+.daymoved{margin:6px 0 10px}
+:root[data-theme=dark] .ltag{background:#1f3324;color:#9fd0a8}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .ltag{background:#1f3324;color:#9fd0a8}}
