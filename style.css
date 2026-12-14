@@ -427,3 +427,17 @@ body::before{content:"";position:fixed;top:0;left:0;right:0;height:var(--sat);ba
 .clslic{color:var(--soft);font-size:14px;margin:6px 0 10px}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .vclassic small,:root:not([data-theme=light]) .item.classic .clsk{color:#d9b56a}}
 :root[data-theme=dark] .vclassic small,:root[data-theme=dark] .item.classic .clsk{color:#d9b56a}
+/* Council 2026-12-14: parasha/date picker */
+header .ptitle{background:none;border:0;color:inherit;padding:0;text-align:start;cursor:pointer;font-family:"David Libre",David,serif}
+header .ptitle span{font-size:.6em;opacity:.8}
+header button.pick{color:inherit;background:rgba(255,255,255,.12);display:flex;flex-direction:column;align-items:center;gap:1px;width:100%;font-family:inherit;min-height:44px}
+header button.pick small{font-size:13px;font-weight:400;opacity:.9}
+header button.pick b{font-size:15px}
+.psheet{max-height:85vh;overflow:auto}
+.psheet h3{margin:0}
+.plist .prow.on{font-weight:700}
+.plist .prow.on>span:first-child::after{content:" ✓";color:var(--blue)}
+.pall summary{font-size:14px;color:var(--soft);font-weight:700;margin-top:14px;cursor:pointer;list-style:none;min-height:44px;display:flex;align-items:center}
+.pall summary::-webkit-details-marker{display:none}
+.pdate{position:relative;display:flex;align-items:center;min-height:48px;border:1px solid var(--line);border-radius:12px;padding:0 12px;margin-top:12px;color:var(--blue);font-weight:600;cursor:pointer}
+.sheet .pdate input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer;padding:0;border:0}
