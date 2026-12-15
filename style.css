@@ -449,3 +449,6 @@ button.vtt b span{font-size:.7em;color:var(--soft)}
 .authline{background:none;border:0;border-top:1px solid var(--line);padding:12px 0 4px;text-align:start;color:var(--blue);font:600 15px Assistant,sans-serif;cursor:pointer;min-height:44px}
 .text a.aauth{color:inherit;text-decoration:underline dotted;text-decoration-color:color-mix(in srgb,var(--h4) 70%,transparent);text-underline-offset:3px;text-decoration-thickness:1px;padding:6px 0;cursor:pointer}
 .authsheet small{color:var(--soft)}
+
+.drlbl{display:block;color:var(--h4);font-size:14px;margin:0 0 4px}
+.drf{color:var(--h4);font-size:.9em}
