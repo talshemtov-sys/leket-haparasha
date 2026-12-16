@@ -16,6 +16,22 @@
   ]
  },
  {
+  "id": "shemot",
+  "hebcal": "Shemot",
+  "name": "שמות",
+  "status": "בכתיבה: עלייה 1, מאמר אחר מאמר (גרסת בדיקה)",
+  "version": "45b351dbe2",
+  "counts": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
   "id": "vayeshev",
   "hebcal": "Vayeshev",
   "name": "וישב",
