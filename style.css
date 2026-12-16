@@ -452,3 +452,8 @@ button.vtt b span{font-size:.7em;color:var(--soft)}
 
 .drlbl{display:block;color:var(--h4);font-size:14px;margin:0 0 4px}
 .drf{color:var(--h4);font-size:.9em}
+
+.fullend{margin:18px 0 6px}
+.fullend .vclassic{margin:0 0 10px}
+.fullend .facts{display:flex;flex-direction:column;align-items:center}
+.plist .prow:has(.st.soon)>span:first-child{color:var(--soft)}
