@@ -372,7 +372,7 @@ button.tsec{cursor:pointer;min-height:44px;border-top:1px solid var(--line);marg
 .stlist small{color:var(--soft);white-space:nowrap;min-width:4.5em}.stlist span{flex:1}.stlist i{font-style:normal;color:var(--blue)}
 .stsheet{max-height:80vh;overflow:auto}
 
-.typechips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 18px}.typechips button{min-height:44px;padding:8px 14px;border-radius:22px;border:1px solid var(--line,#ddd);background:var(--card,#fff);color:inherit;font:inherit}.typechips small{color:var(--soft)}
+.typechips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 18px}.typechips button{min-height:44px;padding:8px 14px;border-radius:22px;border:1px solid var(--line,#ddd);background:var(--page);color:inherit;font:inherit}.typechips small{color:var(--soft)}
 .stgrp{font-weight:700;color:var(--gold,#8a5a12);margin:14px 0 2px}
 .finish.notyet>div:first-child{color:var(--soft)}
 .troles{font-size:14px;color:var(--soft);margin:-2px 0 6px}.tthread{font-size:15px;color:#7a4f0e;margin:0 0 8px;font-weight:600}
@@ -464,3 +464,12 @@ button.vtt b span{font-size:.7em;color:var(--soft)}
 .srclist{margin:12px 0 0;font-size:15px;color:var(--soft)}
 .srclist summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
 .srclist ol{margin:4px 0 0;padding-inline-start:22px;line-height:1.7}
+
+/* topic search (v0.9.41) */
+.srchsheet input[type=search]{width:100%;box-sizing:border-box;min-height:48px;font:inherit;font-size:1.05em;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--page);color:inherit;margin:8px 0}
+.srchsheet .sub{margin:0;color:var(--soft);font-size:.9em}
+.srchsheet .sres{color:var(--soft);font-size:.9em;margin:6px 0}
+.srchsheet .stgrp small{color:var(--soft);font-weight:400}
+.srchsrc{display:flex;flex-direction:column;align-items:flex-start;gap:2px}
+.srchsrc .lnk{min-height:44px;text-align:start}
+.srchbox{display:block;width:100%;min-height:48px;margin:8px 0 14px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--page);color:var(--soft);font:inherit;text-align:start;cursor:pointer}
