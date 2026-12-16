@@ -457,3 +457,10 @@ button.vtt b span{font-size:.7em;color:var(--soft)}
 .fullend .vclassic{margin:0 0 10px}
 .fullend .facts{display:flex;flex-direction:column;align-items:center}
 .plist .prow:has(.st.soon)>span:first-child{color:var(--soft)}
+
+/* tal 16.12: inline refs = work name only, small and light; full list at the end */
+.text .srcp{font-size:.8em;color:var(--soft)}
+.text .srcp a.sref{color:inherit;text-decoration-color:var(--line)}
+.srclist{margin:12px 0 0;font-size:15px;color:var(--soft)}
+.srclist summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}
+.srclist ol{margin:4px 0 0;padding-inline-start:22px;line-height:1.7}
