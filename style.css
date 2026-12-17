@@ -474,3 +474,22 @@ button.vtt b span{font-size:.7em;color:var(--soft)}
 .srchsrc .lnk{min-height:44px;text-align:start}
 .srchbox{display:block;width:100%;min-height:48px;margin:8px 0 14px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--page);color:var(--soft);font:inherit;text-align:start;cursor:pointer}
 .srchsheet .stlist em{display:block;font-style:normal;font-size:.85em;color:var(--soft);margin-top:2px}.srchsheet .stlist em.swhy{color:var(--blue)}
+/* council 2026-12-17: one bottom-docked note composer; the article scrolls above it */
+.ibtns{display:flex;gap:6px;flex:none}
+.anote.dock,.dockm{position:fixed;left:50%;transform:translateX(-50%);width:100%;max-width:560px;box-sizing:border-box;bottom:var(--kb,0px);z-index:15;margin:0;border-radius:16px 16px 0 0;box-shadow:0 -4px 18px rgba(0,0,0,.18);max-height:min(45vh,340px);overflow-y:auto;padding:8px 12px calc(10px + env(safe-area-inset-bottom,0px));background:#f3f6fb;border:1px solid #dbe3ef;border-bottom:0}
+.dockm{background:var(--page);border-color:var(--line)}
+.dockm form{display:flex;flex-direction:column;gap:8px}
+.dockm textarea{width:100%;box-sizing:border-box;border-radius:10px;border:1px solid var(--line);padding:10px;font:inherit;font-size:16px;resize:vertical}
+.anote.dock textarea{min-height:4.2em}
+.dhead{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px;color:var(--soft);margin-bottom:4px}
+.dhead b{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-weight:600}
+.dhead .lnk{font-size:22px;min-width:44px;min-height:36px;line-height:1}
+.dock.min>:not(.dhead),.dockm.min form>:not(.dhead){display:none!important}
+.dock.min,.dockm.min{padding-bottom:calc(4px + env(safe-area-inset-bottom,0px))}
+.dock.min .dhead,.dockm.min .dhead{margin:0}
+.qchip{align-self:flex-start;border:1px solid #b9c7de;background:#e8eef8;color:#1d4f91;border-radius:999px;padding:6px 12px;font:inherit;font-size:14px;margin:0 0 6px;min-height:36px;cursor:pointer}
+.dmore summary{cursor:pointer;color:var(--soft);font-size:14px;padding:4px 0}
+.dmore[open]{display:flex;flex-direction:column;gap:8px}
+body.docked{padding-bottom:min(46vh,350px)}
+body.docked.dockmin{padding-bottom:70px}
+body.docked nav,body.docked .rbar{display:none}
