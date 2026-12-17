@@ -473,3 +473,4 @@ button.vtt b span{font-size:.7em;color:var(--soft)}
 .srchsrc{display:flex;flex-direction:column;align-items:flex-start;gap:2px}
 .srchsrc .lnk{min-height:44px;text-align:start}
 .srchbox{display:block;width:100%;min-height:48px;margin:8px 0 14px;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--page);color:var(--soft);font:inherit;text-align:start;cursor:pointer}
+.srchsheet .stlist em{display:block;font-style:normal;font-size:.85em;color:var(--soft);margin-top:2px}.srchsheet .stlist em.swhy{color:var(--blue)}
