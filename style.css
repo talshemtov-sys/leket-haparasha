@@ -493,3 +493,6 @@ button.vtt b span{font-size:.7em;color:var(--soft)}
 body.docked{padding-bottom:min(46vh,350px)}
 body.docked.dockmin{padding-bottom:70px}
 body.docked nav,body.docked .rbar{display:none}
+/* tal 18.12: the text-size row and its example are one block; the line goes under the example */
+.row.fsrow{border-bottom:0;padding-bottom:4px}
+.fsdemo{margin:0;padding:0 16px 12px;border-bottom:1px solid var(--line)}
