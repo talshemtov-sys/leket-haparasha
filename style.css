@@ -166,6 +166,7 @@ nav button.on{color:var(--blue)}
 .astrip{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0 4px;padding:12px;border-radius:14px;background:#f3f6fb;border:1px solid #dbe3ef}
 .astrip .btn{flex:1;min-height:48px;margin:0}
 .astrip.done{background:#edf7ef;border-color:#bfe2c6;color:#1d6b2f;font-weight:600}
+.astrip .btn.ask{background:var(--page);color:var(--blue);border:2px solid var(--blue);font-weight:700}
 .astrip .anoted{flex-basis:100%;color:#556;font-weight:400}
 .lnk{background:none;border:0;color:#13407a;text-decoration:underline;font:inherit;padding:4px 6px;cursor:pointer}
 .anote{margin:14px 0 4px;padding:12px;border-radius:14px;background:#f3f6fb;border:1px solid #dbe3ef}
