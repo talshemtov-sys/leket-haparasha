@@ -497,3 +497,7 @@ body.docked nav,body.docked .rbar{display:none}
 /* tal 18.12: the text-size row and its example are one block; the line goes under the example */
 .row.fsrow{border-bottom:0;padding-bottom:4px}
 .fsdemo{margin:0;padding:0 16px 12px;border-bottom:1px solid var(--line)}
+
+.wplat{margin:14px 0 4px;font:700 15px Assistant,sans-serif}
+.wother{margin:8px 0 12px}.wother summary{cursor:pointer;font:600 15px Assistant,sans-serif;color:var(--soft);min-height:44px;display:flex;align-items:center}
+.lnk3{border:0;background:none;padding:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}
