@@ -32,6 +32,22 @@
   ]
  },
  {
+  "id": "vaera",
+  "hebcal": "Vaera",
+  "name": "וארא",
+  "status": "בכתיבה: עליות 1-4 (גרסת בדיקה)",
+  "version": "484e817f4d",
+  "counts": [
+   12,
+   11,
+   9,
+   14,
+   0,
+   0,
+   0
+  ]
+ },
+ {
   "id": "vayeshev",
   "hebcal": "Vayeshev",
   "name": "וישב",
