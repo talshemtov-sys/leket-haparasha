@@ -505,3 +505,16 @@ body.docked nav,body.docked .rbar{display:none}
 .tnames{font-size:17px;line-height:2.1;margin:12px 0}.tn{white-space:nowrap}.tdot{font-style:normal;color:var(--soft)}.tl{display:inline-block;color:var(--soft);font-size:13px;margin-inline-end:2px}
 .thq{width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font:16px Assistant,sans-serif;background:var(--card,#fff);color:inherit;margin:6px 0}
 .tupd{font-size:12px;color:var(--soft);margin-top:10px}
+
+/* floating note pencil (council 24.12) */
+#fpen{position:fixed;inset-inline-end:max(12px,calc(50% - 268px));bottom:calc(var(--fpb,69px) + env(safe-area-inset-bottom,0px));z-index:14;width:44px;height:44px;border:0;background:none;padding:4px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .15s}
+#fpen.on{opacity:.85;pointer-events:auto}
+#fpen .fpi{display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%;background:var(--page);border:1px solid var(--line);box-shadow:0 2px 8px rgba(0,0,0,.15);color:var(--blue);font-size:18px}
+#fpen .fpq{position:absolute;top:0;inset-inline-start:0;background:var(--blue);color:#fff;border-radius:99px;font-size:11px;line-height:16px;min-width:16px;text-align:center}
+article.item:last-of-type{padding-bottom:8px}
+/* abbreviation expansion: visible small aside (council 24.12) */
+.abx{font-size:max(.82em,15px);color:#5e6166;font-weight:400;font-style:normal}
+:root[data-big] .abx{font-size:.9em;color:inherit}
+:root[data-theme=dark] .abx{color:#a8abb0}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .abx{color:#a8abb0}}
+:root[data-big] .abx{color:inherit}
