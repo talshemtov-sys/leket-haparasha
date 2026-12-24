@@ -1,5 +1,21 @@
 [
  {
+  "id": "bo",
+  "hebcal": "Bo",
+  "name": "בא",
+  "status": "בכתיבה: כל העליות (גרסת בדיקה)",
+  "version": "86e32e6d1f",
+  "counts": [
+   10,
+   8,
+   8,
+   14,
+   10,
+   9,
+   9
+  ]
+ },
+ {
   "id": "miketz",
   "hebcal": "Miketz",
   "name": "מקץ",
