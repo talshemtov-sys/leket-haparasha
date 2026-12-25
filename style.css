@@ -132,6 +132,8 @@ nav button.on{color:var(--blue)}
 .mixh small{display:block;color:var(--soft);font-size:13px;margin:2px 0 6px}
 .mrow{display:flex;justify-content:space-between;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}
 .mrow:last-of-type{border-bottom:0}
+.mrow .mdesc{display:block;font-size:.8em;color:var(--soft);font-weight:400}
+.meta .also{color:var(--soft)}
 .step{display:flex;align-items:center;gap:8px}
 .step b{min-width:44px;text-align:center;font-size:14px}
 .step b.def{color:var(--soft);font-weight:600}.step b.hide{color:var(--red)}
