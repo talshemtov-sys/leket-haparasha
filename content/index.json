@@ -48,6 +48,22 @@
   ]
  },
  {
+  "id": "mishpatim",
+  "hebcal": "Mishpatim",
+  "name": "משפטים",
+  "status": "בכתיבה: עליות 1–2 (גרסת בדיקה)",
+  "version": "e567fe43f2",
+  "counts": [
+   12,
+   11,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ {
   "id": "shemot",
   "hebcal": "Shemot",
   "name": "שמות",
