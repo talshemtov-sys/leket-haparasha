@@ -4,7 +4,7 @@
   "hebcal": "Beshalach",
   "name": "בשלח",
   "status": "בכתיבה: כל העליות (גרסת בדיקה)",
-  "version": "620786796c",
+  "version": "78b3c02b94",
   "counts": [
    14,
    12,
@@ -20,7 +20,7 @@
   "hebcal": "Bo",
   "name": "בא",
   "status": "בכתיבה: כל העליות (גרסת בדיקה)",
-  "version": "8e3c537775",
+  "version": "55dab67de0",
   "counts": [
    11,
    10,
@@ -36,7 +36,7 @@
   "hebcal": "Miketz",
   "name": "מקץ",
   "status": "טיוטה ראשונה: כל 7 העליות מוכנות",
-  "version": "ff16612a21",
+  "version": "a262f83e63",
   "counts": [
    17,
    11,
@@ -52,7 +52,7 @@
   "hebcal": "Mishpatim",
   "name": "משפטים",
   "status": "בכתיבה: עליות 1–5 (גרסת בדיקה)",
-  "version": "dd47ec1a33",
+  "version": "0eee0b9f0d",
   "counts": [
    12,
    11,
@@ -84,7 +84,7 @@
   "hebcal": "Vaera",
   "name": "וארא",
   "status": "בכתיבה: כל העליות (גרסת בדיקה)",
-  "version": "0405238901",
+  "version": "889c2e2b27",
   "counts": [
    14,
    12,
@@ -100,7 +100,7 @@
   "hebcal": "Vayeshev",
   "name": "וישב",
   "status": "טיוטה: עלייה 1 טיוטה 2, עליות 2-7 מתוך פרק v8, עלייה 5 עוד לא נכתבה",
-  "version": "dbab854e29",
+  "version": "55933b40c1",
   "counts": [
    39,
    1,
@@ -116,7 +116,7 @@
   "hebcal": "Vayigash",
   "name": "ויגש",
   "status": "טיוטה ראשונה: עליות נוספות בדרך",
-  "version": "f7fc9681d9",
+  "version": "14817a3212",
   "counts": [
    26,
    22,
@@ -132,7 +132,7 @@
   "hebcal": "Yitro",
   "name": "יתרו",
   "status": "בכתיבה: כל העליות (גרסת בדיקה)",
-  "version": "08cb36cd9b",
+  "version": "2f665f1203",
   "counts": [
    11,
    12,
