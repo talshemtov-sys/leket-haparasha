@@ -4,11 +4,11 @@
   "hebcal": "Beshalach",
   "name": "בשלח",
   "status": "בכתיבה: כל העליות (גרסת בדיקה)",
-  "version": "a91351bdb8",
+  "version": "aa78d63d19",
   "counts": [
    16,
    14,
-   13,
+   14,
    16,
    11,
    13,
@@ -84,15 +84,15 @@
   "hebcal": "Terumah",
   "name": "תרומה",
   "status": "בכתיבה: כל העליות (גרסת בדיקה)",
-  "version": "f64f10d5ad",
+  "version": "43efe83bb4",
   "counts": [
    14,
    14,
    12,
    11,
    10,
-   10,
-   11
+   12,
+   12
   ]
  },
  {
