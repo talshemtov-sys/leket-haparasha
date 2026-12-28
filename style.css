@@ -520,3 +520,9 @@ article.item:last-of-type{padding-bottom:8px}
 :root[data-theme=dark] .abx{color:#a8abb0}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .abx{color:#a8abb0}}
 :root[data-big] .abx{color:inherit}
+/* council 2026-12-28: hidden read pieces line, funnel in the reading bar, thanks line in the note box */
+.hrline{font-size:14px;color:var(--muted,#777);margin:10px 0;text-align:center}
+.rb.rbf{position:relative}
+.rb.rbf.on::after{content:'';position:absolute;top:8px;inset-inline-end:14px;width:8px;height:8px;border-radius:50%;background:var(--blue)}
+.fbcr{font-size:14px;color:var(--muted,#777)}
+#fbcw input#fbn{margin-top:4px}
