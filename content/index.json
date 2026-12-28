@@ -51,16 +51,16 @@
   "id": "mishpatim",
   "hebcal": "Mishpatim",
   "name": "משפטים",
-  "status": "בכתיבה: עליות 1–5 (גרסת בדיקה)",
-  "version": "fef6a5e272",
+  "status": "בכתיבה: כל העליות (גרסת בדיקה)",
+  "version": "86dd3b9bfa",
   "counts": [
    16,
    16,
    13,
    15,
-   11,
-   0,
-   0
+   14,
+   13,
+   14
   ]
  },
  {
