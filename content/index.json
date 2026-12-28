@@ -80,6 +80,22 @@
   ]
  },
  {
+  "id": "terumah",
+  "hebcal": "Terumah",
+  "name": "תרומה",
+  "status": "בכתיבה: כל העליות (גרסת בדיקה)",
+  "version": "f64f10d5ad",
+  "counts": [
+   14,
+   14,
+   12,
+   11,
+   10,
+   10,
+   11
+  ]
+ },
+ {
   "id": "vaera",
   "hebcal": "Vaera",
   "name": "וארא",
