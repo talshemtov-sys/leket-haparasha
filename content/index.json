@@ -4,7 +4,7 @@
   "hebcal": "Beshalach",
   "name": "בשלח",
   "status": "בכתיבה: כל העליות (גרסת בדיקה)",
-  "version": "aa78d63d19",
+  "version": "80c2b6338b",
   "counts": [
    16,
    14,
@@ -52,7 +52,7 @@
   "hebcal": "Mishpatim",
   "name": "משפטים",
   "status": "בכתיבה: כל העליות (גרסת בדיקה)",
-  "version": "86dd3b9bfa",
+  "version": "011055ffcb",
   "counts": [
    16,
    16,
@@ -84,7 +84,7 @@
   "hebcal": "Terumah",
   "name": "תרומה",
   "status": "בכתיבה: כל העליות (גרסת בדיקה)",
-  "version": "43efe83bb4",
+  "version": "865b05b8a7",
   "counts": [
    14,
    14,
@@ -148,7 +148,7 @@
   "hebcal": "Yitro",
   "name": "יתרו",
   "status": "בכתיבה: כל העליות (גרסת בדיקה)",
-  "version": "d8d7748b9e",
+  "version": "234046227e",
   "counts": [
    13,
    14,
