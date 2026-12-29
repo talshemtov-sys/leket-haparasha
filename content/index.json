@@ -4,7 +4,7 @@
   "hebcal": "Beshalach",
   "name": "בשלח",
   "status": "בכתיבה: כל העליות (גרסת בדיקה)",
-  "version": "80c2b6338b",
+  "version": "058679918e",
   "counts": [
    16,
    14,
@@ -12,7 +12,7 @@
    16,
    11,
    13,
-   13
+   14
   ]
  },
  {
@@ -52,7 +52,7 @@
   "hebcal": "Mishpatim",
   "name": "משפטים",
   "status": "בכתיבה: כל העליות (גרסת בדיקה)",
-  "version": "011055ffcb",
+  "version": "15fe9dca96",
   "counts": [
    16,
    16,
