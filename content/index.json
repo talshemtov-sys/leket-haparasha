@@ -4,7 +4,7 @@
   "hebcal": "Beshalach",
   "name": "בשלח",
   "status": "בכתיבה: כל העליות (גרסת בדיקה)",
-  "version": "9f6893f4a9",
+  "version": "04d4dc26c5",
   "counts": [
    16,
    14,
@@ -20,7 +20,7 @@
   "hebcal": "Bo",
   "name": "בא",
   "status": "בכתיבה: כל העליות (גרסת בדיקה)",
-  "version": "9f49c6608a",
+  "version": "046a2ed309",
   "counts": [
    11,
    10,
@@ -52,7 +52,7 @@
   "hebcal": "Mishpatim",
   "name": "משפטים",
   "status": "בכתיבה: כל העליות (גרסת בדיקה)",
-  "version": "55111ba02d",
+  "version": "6a18d80dbb",
   "counts": [
    16,
    16,
@@ -68,7 +68,7 @@
   "hebcal": "Shemot",
   "name": "שמות",
   "status": "בכתיבה: כל העליות (גרסת בדיקה)",
-  "version": "caa4636d58",
+  "version": "825858538b",
   "counts": [
    19,
    17,
@@ -84,7 +84,7 @@
   "hebcal": "Terumah",
   "name": "תרומה",
   "status": "בכתיבה: כל העליות (גרסת בדיקה)",
-  "version": "7d3778a9f2",
+  "version": "a3a3f6660b",
   "counts": [
    14,
    14,
@@ -100,7 +100,7 @@
   "hebcal": "Vaera",
   "name": "וארא",
   "status": "בכתיבה: כל העליות (גרסת בדיקה)",
-  "version": "ee9d521be9",
+  "version": "4b4aa70358",
   "counts": [
    14,
    12,
@@ -148,7 +148,7 @@
   "hebcal": "Yitro",
   "name": "יתרו",
   "status": "בכתיבה: כל העליות (גרסת בדיקה)",
-  "version": "80dde51f81",
+  "version": "9c0e14b075",
   "counts": [
    13,
    14,
